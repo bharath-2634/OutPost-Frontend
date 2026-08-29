@@ -3,7 +3,7 @@
  * Global authentication state management
  */
 
-import React, {
+import {
   createContext,
   useContext,
   useState,
@@ -11,11 +11,10 @@ import React, {
   ReactNode,
   useCallback,
 } from 'react';
-import { User, RegisterInput, LoginInput } from '../types/auth.types';
+import { User } from '../types/auth.types';
 import { authService } from '../services/authService';
-import { tokenManager } from '../utils/tokenManager';
 
-interface AuthContextType {
+export interface AuthContextType {
   user: User | null;
   isLoading: boolean;
   isAuthenticated: boolean;

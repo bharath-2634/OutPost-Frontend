@@ -1,0 +1,28 @@
+.sender-select-element {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #111827;
+  font-weight: 500;
+  font-size: 13px;
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.sender-select-element:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.sender-select-element option {
+  padding: 8px;
+  font-weight: 500;
+}
+
+.sender-select-element option:disabled {
+  color: #9ca3af;
+  background-color: #f9fafb;
+}

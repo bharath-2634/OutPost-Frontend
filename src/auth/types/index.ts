@@ -6,6 +6,8 @@ export type {
   User,
   AuthResponse,
   ApiErrorResponse,
-  LoginRequest,
+  RegisterInput,
+  LoginInput,
+  GoogleLoginRequest,
   RefreshResponse,
 } from './auth.types';
